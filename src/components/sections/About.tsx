@@ -3,7 +3,6 @@ import FadeContent from "@/components/reactbits/FadeContent/FadeContent";
 import SplitText from "@/components/reactbits/SplitText/SplitText";
 import TiltedCard from "@/components/reactbits/TiltedCard/TiltedCard";
 import Button from "@/components/ui/Button";
-import { IMG } from "@/data/images";
 
 export default function About() {
   return (
@@ -16,7 +15,7 @@ export default function About() {
             <div aria-hidden className="absolute -left-3 -top-3 size-24 border-l-4 border-t-4 border-brand-red sm:-left-5 sm:-top-5 sm:size-32" />
             <div className="relative aspect-[3/2] w-full">
               <TiltedCard
-                imageSrc={IMG.interior.src}
+                imageSrc="/shop.png"
                 altText="Inside African Afro Barbershop: barber stations, mirrors, teal walls, chairs and flooring"
                 captionText="Inside African Afro"
                 containerHeight="100%"

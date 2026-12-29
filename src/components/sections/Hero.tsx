@@ -6,7 +6,6 @@ import RotatingText from "@/components/reactbits/RotatingText/RotatingText";
 import SplitText from "@/components/reactbits/SplitText/SplitText";
 import Button from "@/components/ui/Button";
 import { BUSINESS } from "@/data/business";
-import { IMG } from "@/data/images";
 import { useIsDesktop, useReducedMotion } from "@/hooks/useMedia";
 
 const Aurora = lazy(() => import("@/components/reactbits/Aurora/Aurora"));
@@ -48,9 +47,7 @@ export default function Hero() {
               <div aria-hidden className="absolute -bottom-3 -left-3 hidden size-full border border-teal-bright/70 sm:block lg:-bottom-5 lg:-left-5" />
               <div className="relative aspect-[5/4] overflow-hidden bg-navy sm:aspect-[16/10] lg:aspect-[4/5]">
                 <img
-                  src={IMG.exterior.src}
-                  width={IMG.exterior.w}
-                  height={IMG.exterior.h}
+                  src="/hero.png"
                   alt="African Afro Barbershop storefront on W Boughton Rd, Bolingbrook"
                   fetchPriority="high"
                   decoding="async"
@@ -81,7 +78,7 @@ export default function Hero() {
           <h1
             id="hero-title"
             aria-label="Fresh cuts. Bold identity. No compromise."
-            className="mt-5 text-[clamp(3rem,13.5vw,4.6rem)] leading-[0.95] sm:text-[clamp(3.6rem,10vw,6rem)] lg:mt-7 lg:text-[clamp(5rem,8.1vw,9.2rem)] lg:leading-[0.9]"
+            className="mt-5 text-[clamp(3rem,13.5vw,4.6rem)] leading-[0.95] sm:text-[clamp(3.6rem,10vw,6rem)] lg:mt-7 lg:text-[clamp(4.5rem,7.2vw,8.2rem)] lg:leading-[0.9]"
           >
             <span aria-hidden className="block">
               <span className={lineCls}>

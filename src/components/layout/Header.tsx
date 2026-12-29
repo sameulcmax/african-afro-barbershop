@@ -62,12 +62,12 @@ function DesktopHeader({ scrolled, active }: { scrolled: boolean; active: string
         className={cn(
           "relative mx-auto flex items-center justify-between gap-6 px-8 transition-[height,background-color,box-shadow] duration-500 ease-out-expo xl:px-14",
           scrolled
-            ? "h-[64px] bg-navy-deep/95 shadow-[0_10px_30px_-12px_rgba(0,0,0,0.6)] backdrop-blur-md"
+            ? "h-[64px] bg-white shadow-[0_10px_30px_-12px_rgba(0,0,0,0.18)]"
             : "h-[88px] bg-white shadow-[0_1px_0_rgba(16,43,58,0.08)]",
         )}
       >
         <a href="#home" aria-label="African Afro Barbershop — home" className="cursor-target shrink-0" data-cursor-label="HOME">
-          <Logo tone={scrolled ? "light" : "dark"} compact={scrolled} />
+          <Logo compact={scrolled} />
         </a>
 
         <nav aria-label="Primary" className="absolute left-1/2 -translate-x-1/2">
@@ -84,9 +84,9 @@ function DesktopHeader({ scrolled, active }: { scrolled: boolean; active: string
                   data-nav={l.id}
                   aria-current={active === l.id ? "true" : undefined}
                   className={cn(
-                    "group relative block px-5 py-6 font-condensed text-[0.92rem] font-medium uppercase tracking-[0.2em] transition-colors duration-300",
-                    scrolled ? "py-5 text-white/80 hover:text-white" : "text-navy hover:text-teal",
-                    active === l.id && (scrolled ? "text-white" : "text-navy-deep"),
+                    "group relative block px-5 py-6 font-condensed text-[0.92rem] font-medium uppercase tracking-[0.2em] text-navy transition-colors duration-300 hover:text-teal",
+                    scrolled && "py-5",
+                    active === l.id && "text-navy-deep",
                   )}
                 >
                   {l.label}
@@ -158,7 +158,7 @@ function MobileHeader() {
           logoHref="#home"
           items={MOBILE_ITEMS}
           cta={{ label: "Call Now", href: BUSINESS.phones[0].href }}
-          theme="dark"
+          theme="light"
           surface="solid"
           cardEffect="rise"
           cardHeight={118}
@@ -168,13 +168,13 @@ function MobileHeader() {
           ariaLabel="Primary"
           style={
             {
-              "--cn-panel": "rgba(9,28,41,0.96)",
-              "--cn-solid": "#091C29",
+              "--cn-panel": "rgba(255,255,255,0.96)",
+              "--cn-solid": "#FFFFFF",
               "--cn-radius": "4px",
               "--cn-bar": "58px",
-              "--cn-logo": "34px",
-              "--cn-edge": "rgba(18,166,168,0.35)",
-              "--cn-tile": "#102B3A",
+              "--cn-logo": "52px",
+              "--cn-edge": "rgba(16,43,58,0.12)",
+              "--cn-tile": "#F3F6F7",
             } as React.CSSProperties
           }
         />

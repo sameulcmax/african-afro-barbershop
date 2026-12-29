@@ -5,7 +5,6 @@ import TiltedCard from "@/components/reactbits/TiltedCard/TiltedCard";
 import Button from "@/components/ui/Button";
 import Eyebrow from "@/components/ui/Eyebrow";
 import { BUSINESS } from "@/data/business";
-import { IMG } from "@/data/images";
 
 export default function Location() {
   return (
@@ -71,7 +70,7 @@ export default function Location() {
               <span aria-hidden className="absolute -right-2 -top-2 z-10 size-8 bg-brand-red" />
               <div className="relative aspect-[3/2] w-full">
                 <TiltedCard
-                  imageSrc={IMG.exterior.src}
+                  imageSrc="/hero.png"
                   altText="African Afro Barbershop storefront with sign on W Boughton Rd, Bolingbrook"
                   containerHeight="100%"
                   containerWidth="100%"

@@ -1,4 +1,3 @@
-import ScrollFloat from "@/components/reactbits/ScrollFloat/ScrollFloat";
 import ScrollReveal from "@/components/reactbits/ScrollReveal/ScrollReveal";
 import ScrollVelocity from "@/components/reactbits/ScrollVelocity/ScrollVelocity";
 import Eyebrow from "@/components/ui/Eyebrow";
@@ -26,33 +25,10 @@ export default function BrandIntro() {
       <div className="mx-auto max-w-[1500px] px-5 pb-16 pt-20 sm:px-8 sm:pt-28 lg:px-14 lg:pb-24 lg:pt-36">
         <Eyebrow className="text-teal">Our philosophy</Eyebrow>
 
-        <div id="intro-title" role="heading" aria-level={2} className="mt-8 font-display leading-[0.92]">
-          <span className="sr-only">It's more than a haircut. It's your identity.</span>
-          <span aria-hidden className="block">
-            <ScrollFloat
-              splitBy="words"
-              effect="float"
-              scrollStart="top bottom-=10%"
-              scrollEnd="top 55%"
-              containerClassName="block my-0! "
-              textClassName="font-display! uppercase text-left! font-normal! leading-[1] text-[clamp(2.4rem,7.2vw,7rem)]! text-navy"
-            >
-              IT'S MORE THAN A HAIRCUT.
-            </ScrollFloat>
-            <span className="mt-1 block lg:ml-[10vw]">
-              <ScrollFloat
-                splitBy="words"
-                effect="float"
-                scrollStart="top bottom-=5%"
-                scrollEnd="top 50%"
-                containerClassName="block my-0!"
-                textClassName="font-display! uppercase text-left! font-normal! leading-[1] text-[clamp(2.4rem,7.2vw,7rem)]! text-teal"
-              >
-                IT'S YOUR IDENTITY.
-              </ScrollFloat>
-            </span>
-          </span>
-        </div>
+        <h2 id="intro-title" className="mt-8 font-display text-[clamp(2.4rem,7.2vw,7rem)] font-normal uppercase leading-[0.92]">
+          <span className="block">IT'S MORE THAN A HAIRCUT.</span>
+          <span className="mt-1 block text-teal lg:ml-[10vw]">IT'S YOUR IDENTITY.</span>
+        </h2>
 
         <div className="mt-14 grid gap-10 lg:mt-24 lg:grid-cols-12">
           <div className="hidden items-start gap-4 lg:col-span-3 lg:flex">
